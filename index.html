@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Fitness & Wellness Portal</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+h2{
+color:darkgreen;
+text-align:center;
+}
+#highlight{
+background-color:#e6ffe6;
+padding:10px;
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-success">
+<div class="container-fluid">
+<a class="navbar-brand" href="#">FitLife</a>
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="programs.html">Programs</a></li>
+<li class="nav-item"><a class="nav-link" href="contact.html" target="_blank">Contact</a></li>
+
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Account</a>
+<ul class="dropdown-menu">
+<li><a class="dropdown-item" href="#">Login</a></li>
+<li><a class="dropdown-item" href="#">Register</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+
+<div class="banner">
+<h1 style="color:green;">Your Health, Our Priority</h1>
+</div>
+
+<div class="container mt-4">
+<p id="highlight">
+The Fitness and Wellness Portal provides workout programs, nutrition guidance,
+and health tracking features to help users maintain a healthy lifestyle.
+</p>
+</div>
+
+<div class="container text-center">
+<h2>Popular Programs</h2>
+<img src="https://res.cloudinary.com/peloton-cycle/image/fetch/f_auto,c_limit,w_3840,q_90/https://images.ctfassets.net/6ilvqec50fal/ast-11-stretching-mistakes-and-how-to-avoid-them/2b32d0d30b9d888ad4ebdd2de88272c4/hannah_stretch-mistakes_hed-2560x1440.jpeg" class="program-img">
+<img src="https://images.squarespace-cdn.com/content/v1/537b0649e4b0f6c6b6877a35/1434530828327-07LDC8UHSZM2EUUCC4RF/image-asset.jpeg" class="program-img">
+</div>
+
+<div class="container mt-4">
+<h2>Available Programs</h2>
+<table class="table table-bordered table-striped">
+<tr>
+<th>Program</th>
+<th>Duration</th>
+<th>Level</th>
+</tr>
+<tr>
+<td>Yoga</td>
+<td>8 Weeks</td>
+<td>Beginner</td>
+</tr>
+<tr>
+<td>Strength Training</td>
+<td>12 Weeks</td>
+<td>Intermediate</td>
+</tr>
+</table>
+</div>
+
+<div class="container">
+<h2>Why Choose FitLife?</h2>
+<ul>
+<li>Certified Trainers</li>
+<li>Personalized Plans</li>
+<li>Online Support</li>
+</ul>
+
+<ol>
+<li>Register</li>
+<li>Select Program</li>
+<li>Start Training</li>
+</ol>
+</div>
+
+<div class="container mt-4 mb-5">
+<h2>Join a Program</h2>
+<form class="border p-4">
+<label>Name:</label>
+<input type="text" class="form-control">
+
+<label>Email:</label>
+<input type="email" class="form-control">
+
+<label>Select Program:</label>
+<select class="form-select">
+<option>Yoga</option>
+<option>Strength Training</option>
+</select>
+
+<label>Upload Medical Certificate:</label>
+<input type="file" class="form-control">
+
+<button class="btn btn-success mt-3">Submit</button>
+</form>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
